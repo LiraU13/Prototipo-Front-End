@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es-en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@200&family=Comfortaa:wght@300;400;500&family=Didact+Gothic&family=Nova+Square&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link href='https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/justifying_student.css">
+    <title>Nuevo Justificante</title>
+</head>
+<body>
+    <div class="grid-container">
+        <!-- HEADER -->
+        <header class="header">
+            <nav class="navbar">
+                <a href="home.html" class="logo">
+                    <img src="img/logoUTT.png" alt="Logo UTT">
+                    <h1>SIIUTT</h1> 
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="home.html">Inicio</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="#">UTT <i class='bx bxs-chevron-down'></i></a>
+                        <ul class="dropdown-content">
+                            <li><a href="#">Página UTT</a></li>
+                            <li><a href="#">EVAUTT</a></li>
+                            <li><a href="#">SAIIUTT</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" class="active">Tutoría <i class='bx bxs-chevron-down'></i></a>
+                        <ul class="dropdown-content">
+                            <li><a href="justifying_student.html">Justificantes Alumno</a></li>
+                            <li><a href="justifying_teacher.html">Justificantes Tutores</a></li>
+                            <li><a href="justifying_principal.html">Justificantes Director</a></li>
+                            <li><a href="individual_monitoring.html">Seguimiento Individual</a></li>
+                            <li><a href="survey_leave.html">Encuesta Causa de Baja</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#">Servicios</a></li>
+                </ul>
+
+                <a href="login.html" class="btn-login-desktop">Cerrar sesión</a>
+                <!-- Changed to 'Cerrar sesión' or similar since they are inside the app? Or keep "Iniciar sesión" if this is public?
+                     The original had 'icon-exit', implying logout. I'll use "Cerrar sesión" for context or just the existing button style.
+                     Wait, original code had: <a href="login.html"><img src="img/cerrar-sesion.png" ...></a> 
+                     I will use a button style for Logout. -->
+                
+                <div class="hamburger">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </nav>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <!-- VISTA ESCRITORIO -->
+            <div class="flex-container">
+                <div class="back-container1">
+                    <div class="text-container">
+                        <p class="p2">Asunto: Justificante.</p>
+                        <p class="p3">El Carmen Xalpatlahuaya Tlax., a <span id="current-date">03 de Junio de 2024</span>.</p>
+                        <p class="p4">PROFESOR(A) DE CARRERA <br> PRESENTE.</p>
+                        <p class="p5">Por este medio, informo a Usted que el (la) alumno (a) C. <b>NOMBRE DEL ALUMNO</b> del grupo <b>A</b> de la
+                            carrera de Tecnologías de la información, <b>TSU</b> <input class="tsu-check" type="checkbox" checked>
+                            <b>Ingeniería</b> <input class="ing-check" type="checkbox"> , solicita permiso para ausentarse el
+                            (los) día(s) <input class="days-inp" placeholder="ie. 18, 19" type="text"> de <input class="month2-inp"
+                                placeholder="Mes" type="text"> del año en curso, por motivos
+                                <select class="ds-list">
+                                    <option>salud</option>
+                                    <option>economía</option>
+                                    <option>transporte</option>
+                                    <option>accidente</option>
+                                    <option>trámite de documentos</option>
+                                    <option>comisión</option>
+                                    <option>problemas personales</option>
+                                    <option>familiares</option>
+                                    <option>otros (explicar)</option>
+                                </select> 
+                                <input class="motive-inp" placeholder="Detalle el motivo..." type="text">
+                                , causa por la cual pido a Usted(es)
+                            de la manera más atenta le de las facilidades para recuperar los temas y/o actividades realizados.
+                            <br> Esperando su total comprensión, me es grato quedar de Usted para cualquier duda o aclaración.
+                        </p>
+                    </div>
+                </div>
+        
+                <div class="back-container2">
+                    <div class="op-container">
+                        <label class="ds-txt">Docentes con inasistencia:</label> <br>
+                        <select class="ds-list" id="teacher-select">
+                            <option>Seleccionar Docente...</option>
+                            <option>Docente 1</option>
+                            <option>Docente 2</option>
+                            <option>Docente 3</option>
+                            <option>Docente 4</option>
+                        </select>
+                        <p id="ds-selected" style="margin-top: 10px; font-weight: 500; color: var(--primary-green);"></p>
+                        
+                        <p class="ea-doc">Evidencia por inasistencia:</p>
+                        <input type="file" id="docs" accept="application/pdf" multiple style="width: 100%;">
+                        
+                        <div class="buttons-wrapper">
+                            <a href="justifying_history-student.html" class="btn-test">Historial</a>
+                            <button type="button" class="btn-send">Enviar</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        
+            <!-- VISTA MOVIL -->
+            <div class="phone-container">
+                <div class="back-container3">
+                    <div class="text-container">
+                        <p class="p1-2" style="color: var(--primary-green); font-size: 1.2rem;">Datos para justificante</p>
+                        <p class="p2-2 date-display">Fecha actual</p>
+                        <p class="p3-2"><b>Nombre: </b><br> NOMBRE DEL ALUMNO</p>
+                        <p class="p4-2"><b>Grado: </b><br> TSU <input class="tsu-check" type="checkbox" checked> Ingeniería <input class="ing-check" type="checkbox"></p>
+                        <p class="p5-2"><b>Días de inasistencia: </b><br> <input class="days-inp" placeholder="Días" type="text" style="width:60px"> de <input class="month2-inp" placeholder="Mes" type="text" style="width:80px"> de 2024</p>
+                        <p class="p6-2"><b>Motivo: </b><br> <input class="motive-inp" placeholder="Ej. Salud" type="text"></p>
+                    </div>
+                </div>
+        
+                <div class="back-container4">
+                    <div class="op-container">
+                        <p class="p1-2" style="color: var(--primary-green);">Inf. de inasistencia</p>
+                        <label class="ds-txt">Docentes:</label> <br>
+                        <select class="ds-list" id="teacher-select-mobile" style="width: 100%;">
+                            <option>Seleccionar...</option>
+                            <option>Docente 1</option>
+                            <option>Docente 2</option>
+                            <option>Docente 3</option>
+                            <option>Docente 4</option>
+                        </select>
+                        <p id="ds-selected-mobile" style="min-height: 20px;"></p>
+                        
+                        <p class="ea-doc">Evidencia:</p>
+                        <input type="file" id="docs-mobile" accept="application/pdf" multiple style="width: 100%;">
+                        
+                        <div style="margin-top: 20px; display: grid; gap: 10px;">
+                            <!-- <button type="button" class="btn-dld">Descargar</button> -->
+                            <button type="button" class="btn-send" style="float:none; width: 100%;">Enviar Justificante</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>&copy; 2025 Universidad Tecnológica de Tlaxcala. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+    
+    <script src="js/menu.js"></script>
+    <script src="js/justifying.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Set current date
+            const dateSpan = document.getElementById('current-date');
+            if(dateSpan) {
+                const now = new Date();
+                const options = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+                dateSpan.textContent = now.toLocaleDateString('es-ES', options);
+                
+                const mobileDate = document.querySelector('.date-display');
+                if(mobileDate) mobileDate.textContent = now.toLocaleDateString('es-ES', options);
+            }
+
+            // Selection Logic
+            const setupSelection = (selectId, displayId) => {
+                const selectElement = document.getElementById(selectId);
+                const displayContainer = document.getElementById(displayId);
+                if(selectElement && displayContainer){
+                    selectElement.addEventListener('change', function () {
+                        const selectedOptions = Array.from(this.selectedOptions).map(option => option.text).filter(t => !t.includes('Seleccionar'));
+                        displayContainer.innerHTML = selectedOptions.join(', ');
+                    });
+                }
+            };
+            
+            setupSelection('teacher-select', 'ds-selected');
+            setupSelection('teacher-select-mobile', 'ds-selected-mobile');
+        });
+    </script>
+</body>
+</html>

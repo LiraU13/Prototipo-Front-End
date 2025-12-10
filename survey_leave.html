@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es-en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@200&family=Comfortaa:wght@300;400;500&family=Didact+Gothic&family=Nova+Square&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link href='https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/survey.css">
+    <title>Encuesta Causa de Baja | SIIUTT</title>
+</head>
+<body>
+    <div class="grid-container">
+        <!-- HEADER -->
+        <header class="header">
+            <nav class="navbar">
+                <a href="home.html" class="logo">
+                    <img src="img/logoUTT.png" alt="Logo UTT">
+                    <h1>SIIUTT</h1> 
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="home.html">Inicio</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="#">UTT <i class='bx bxs-chevron-down'></i></a>
+                        <ul class="dropdown-content">
+                            <li><a href="#">Página UTT</a></li>
+                            <li><a href="#">EVAUTT</a></li>
+                            <li><a href="#">SAIIUTT</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" class="active">Tutoría <i class='bx bxs-chevron-down'></i></a>
+                        <ul class="dropdown-content">
+                            <li><a href="justifying_student.html">Justificantes Alumno</a></li>
+                            <li><a href="justifying_teacher.html">Justificantes Tutores</a></li>
+                            <li><a href="justifying_principal.html">Justificantes Director</a></li>
+                            <li><a href="individual_monitoring.html">Seguimiento Individual</a></li>
+                            <li><a href="survey_leave.html">Encuesta Causa de Baja</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#">Servicios</a></li>
+                </ul>
+
+                <a href="login.html" class="btn-login-desktop">Cerrar sesión</a>
+                
+                <div class="hamburger">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </nav>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <div class="flex-container">
+                <!-- PANEL IZQUIERDO: ENCUESTA -->
+                <div class="back-container1">
+                    <h2>Encuesta sobre Causa de Baja</h2>
+                    <p class="intro-text">Por favor, completa la siguiente información con honestidad para ayudarnos a mejorar nuestros servicios educativos.</p>
+
+                    <form class="survey-form">
+                        <div class="form-section">
+                            <h3>1. Motivo Principal de Baja</h3>
+                            <div class="radio-group-vertical">
+                                <label><input type="radio" name="motivo" value="economico"> Económico</label>
+                                <label><input type="radio" name="motivo" value="personal"> Personal / Familiar</label>
+                                <label><input type="radio" name="motivo" value="laboral"> Laboral</label>
+                                <label><input type="radio" name="motivo" value="academico"> Académico / Reprobación</label>
+                                <label><input type="radio" name="motivo" value="salud"> Salud</label>
+                                <label><input type="radio" name="motivo" value="otro"> Otro (Especificar abajo)</label>
+                            </div>
+                            <textarea placeholder="Especificar otro motivo..." class="answer-text"></textarea>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>2. Evaluación de Servicios</h3>
+                            <table class="survey-table">
+                                <thead>
+                                    <tr>
+                                        <th>Aspecto</th>
+                                        <th>Excelente</th>
+                                        <th>Bueno</th>
+                                        <th>Regular</th>
+                                        <th>Malo</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>Atención Docente</td>
+                                        <td><input type="radio" name="docente" value="5"></td>
+                                        <td><input type="radio" name="docente" value="4"></td>
+                                        <td><input type="radio" name="docente" value="3"></td>
+                                        <td><input type="radio" name="docente" value="2"></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Instalaciones</td>
+                                        <td><input type="radio" name="instalaciones" value="5"></td>
+                                        <td><input type="radio" name="instalaciones" value="4"></td>
+                                        <td><input type="radio" name="instalaciones" value="3"></td>
+                                        <td><input type="radio" name="instalaciones" value="2"></td>
+                                    </tr>
+                                    <tr>
+                                        <td>Ambiente Escolar</td>
+                                        <td><input type="radio" name="ambiente" value="5"></td>
+                                        <td><input type="radio" name="ambiente" value="4"></td>
+                                        <td><input type="radio" name="ambiente" value="3"></td>
+                                        <td><input type="radio" name="ambiente" value="2"></td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>3. Comentarios Adicionales</h3>
+                            <p class="question-label">¿Hay algo que la universidad podría haber hecho para evitar tu baja?</p>
+                            <textarea class="answer-text" placeholder="Escribe tus comentarios aquí..."></textarea>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- PANEL DERECHO: DATOS DEL ALUMNO -->
+                <div class="back-container2">
+                    <div class="date-display">
+                        <p>El Carmen Xalpatlahuaya Tlax., a <b id="current-date"></b>.</p>
+                    </div>
+
+                    <h2>Datos del Alumno</h2>
+                    <div class="student-info">
+                        <div class="info-group">
+                            <label>Nombre del Alumno</label>
+                            <input type="text" class="input-field" placeholder="Nombre completo">
+                        </div>
+                        <div class="info-group">
+                            <label>Matrícula</label>
+                            <input type="text" class="input-field" placeholder="Ej. 2022IDGS003">
+                        </div>
+                        <div class="info-group">
+                            <label>Carrera</label>
+                            <select class="select-field">
+                                <option>Seleccionar...</option>
+                                <option>TIADSM</option>
+                                <option>Mecatrónica</option>
+                                <option>Diseño Textil</option>
+                            </select>
+                        </div>
+                        <div class="info-group">
+                            <label>Tutor</label>
+                            <input type="text" class="input-field" placeholder="Nombre del Tutor">
+                        </div>
+                        
+                        <button type="button" class="btn-submit">
+                            <i class='bx bx-send'></i> Enviar Encuesta
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>&copy; 2025 Universidad Tecnológica de Tlaxcala. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="js/menu.js"></script>
+    <script>
+        const dateElement = document.getElementById('current-date');
+        const options = { year: 'numeric', month: 'long', day: 'numeric' };
+        dateElement.textContent = new Date().toLocaleDateString('es-ES', options);
+    </script>
+</body>
+</html>

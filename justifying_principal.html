@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es-en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@200&family=Comfortaa:wght@300;400;500&family=Didact+Gothic&family=Nova+Square&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css" />
+    <link href='https://unpkg.com/boxicons@2.0.7/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/justifying_principal.css">
+    <title>Justificantes - Director | SIIUTT</title>
+</head>
+<body>
+    <div class="grid-container">
+        <!-- HEADER -->
+        <header class="header">
+            <nav class="navbar">
+                <a href="home.html" class="logo">
+                    <img src="img/logoUTT.png" alt="Logo UTT">
+                    <h1>SIIUTT</h1> 
+                </a>
+
+                <ul class="nav-links">
+                    <li><a href="home.html">Inicio</a></li>
+                    
+                    <li class="dropdown">
+                        <a href="#">UTT <i class='bx bxs-chevron-down'></i></a>
+                        <ul class="dropdown-content">
+                            <li><a href="#">Página UTT</a></li>
+                            <li><a href="#">EVAUTT</a></li>
+                            <li><a href="#">SAIIUTT</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="dropdown">
+                        <a href="#" class="active">Tutoría <i class='bx bxs-chevron-down'></i></a>
+                        <ul class="dropdown-content">
+                            <li><a href="justifying_student.html">Justificantes Alumno</a></li>
+                            <li><a href="justifying_teacher.html">Justificantes Tutores</a></li>
+                            <li><a href="justifying_principal.html">Justificantes Director</a></li>
+                            <li><a href="individual_monitoring.html">Seguimiento Individual</a></li>
+                            <li><a href="survey_leave.html">Encuesta Causa de Baja</a></li>
+                        </ul>
+                    </li>
+
+                    <li><a href="#">Servicios</a></li>
+                </ul>
+
+                <a href="login.html" class="btn-login-desktop">Cerrar sesión</a>
+                
+                <div class="hamburger">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </nav>
+        </header>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+            <div class="flex-container">
+                <div class="back-container1">
+                    <div class="header-tools">
+                        <h2>
+                            Justificantes
+                            <span class="table-row-count"></span>
+                        </h2>
+                        <select class="ds-list">
+                            <option>Nuevos</option>
+                            <option>Vistos</option>
+                            <option>Aceptados</option>
+                            <option>Rechazados</option>
+                            <option>Fecha más reciente</option>
+                            <option>Fecha más larga</option>
+                            <option>Nombre A-Z</option>
+                            <option>Nombre Z-A</option>
+                        </select>
+                    </div>
+
+                    <div class="table-widget">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Alumno</th>
+                                    <th>Faltó el</th>
+                                    <th>Fecha Envío</th>
+                                    <th>Tutor</th>
+                                    <th>Respuesta Tutor</th>
+                                    <th>Fecha Resp.</th>
+                                    <th>Estado</th>
+                                    <th>Opciones</th>
+                                </tr>
+                            </thead>
+                            <tbody id="team-member-rows">
+                                <!-- Contenido dinámico -->
+                            </tbody>
+                            <tfoot>
+                                <tr>
+                                    <td colspan="8">
+                                        <ul class="pagination">
+                                            <!-- Paginación dinámica -->
+                                        </ul>
+                                    </td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>&copy; 2025 Universidad Tecnológica de Tlaxcala. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script src="js/menu.js"></script>
+    <script src="js/justifying_table-principal.js"></script>
+</body>
+</html>

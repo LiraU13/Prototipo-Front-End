@@ -1,0 +1,220 @@
+.flex-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+}
+
+.back-container1 {
+    flex: 2;
+    background-color: white;
+    border-radius: 20px;
+    width: 65%;
+    height: auto;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+h2 {
+    letter-spacing: 0.5pxy;
+    padding: 0.2rem;
+}
+
+.ds-list {
+    width: auto;
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    letter-spacing: 1.35px;
+    border: 1px solid rgba(0, 0, 0, 0.315);
+    border-radius: 3px;
+    padding: 1px 0px;
+    margin-left: 330px;
+}
+
+.table-widget {
+    overflow-x: auto;
+    padding: 0.2rem;
+}
+
+.table-widget table {
+    width: 100%;
+    margin-top: 5px;
+    border-collapse: collapse;
+}
+
+.table-widget th {
+    padding: 0.5rem 1rem;
+    font-size: 0.875rem;
+    text-align: justify;
+    font-weight: bold;
+}
+
+.table-widget thead {
+    border-top: 2px ridge;
+    border-bottom: 2px ridge;
+}
+
+.table-widget td {
+    padding: 1rem 1rem;
+    vertical-align: middle;
+}
+
+.table-widget tbody tr {
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+.table-widget tbody tr:hover {
+    background: #e2ffe2;
+}
+
+.table-row-count {
+    font-size: 0.8rem;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    margin-left: 1.5rem;
+    border-radius: 0.5rem;
+}
+
+.profile-info__alias {
+    padding-top: 8px;
+}
+
+.team-member-profile {
+    display: flex;
+    gap: 1rem;
+    align-items: left;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+}
+
+.status {
+    border-radius: 0.3rem;
+    padding: 0.5rem;
+    font-weight: 700;
+}
+
+.status--Aceptado {
+    background: #EAFEF3;
+    color: #0e7a40;
+}
+
+.status--Rechazado {
+    background: #ffb491;
+    color: #7e2525;
+}
+
+.status--Cancelado {
+    background: #fffeb4;
+    color: #a09d00;
+}
+
+.tags {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.tag {
+    padding: 0.5rem;
+    background: var(--gray-mid);
+    border-radius: 0.3rem;
+    font-weight: 700;
+}
+
+.tag--Detalles {
+    background: #ede5ff;
+    color: #4000ff;
+}
+
+.tag--Aceptar {
+    color: #3bbb00;
+    background: #e6fbdd;
+}
+
+.tag--Cancelar {
+    background: #e6c3c3;
+    color: #520000;
+}
+
+.tag--Eliminar {
+    background: #ffe3e3;
+    color: #ff0000;
+}
+
+.tag--Seguimiento {
+    background: #00000021;
+    color: white;
+}
+
+.table-widget {
+    min-height: 5rem;
+}
+
+.pagination {
+    list-style-type: none;
+    display: flex;
+    gap: 1rem;
+    padding: 0;
+}
+
+.pagination a {
+    display: block;
+    color: black;
+    font-size: 1.2rem;
+    text-decoration: none;
+    font-weight: 800;
+    padding: 0.2rem 1rem;
+    border-radius: 5px;
+}
+
+.pagination a:hover, .pagination a.active{
+    background: #000000;
+    text-decoration: none;
+    color: white;
+}
+
+.back-container2 {
+    flex: 1;
+    background-color: white;
+    border-radius: 20px;
+    width: 35%;
+    height: auto;
+    padding: 20px;
+    margin: 20px;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+input {
+    font-family: "Poppins", sans-serif;
+    font-size: 14px;
+    letter-spacing: 1.35px;
+    text-align: center;
+    border: 1px solid rgba(0, 0, 0, 0.315);
+    border-radius: 3px;
+    padding: 1px 0px;
+}
+
+.btn-send {
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    border: none;
+    background: #f57000;
+    padding: 8px 13px;
+    border-radius: 3px;
+    color: white;
+    cursor: pointer;
+    margin-top: 30px;
+    float: right;
+}
+
+.btn-send:hover {
+    filter: brightness(1.25);
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3);
+}
